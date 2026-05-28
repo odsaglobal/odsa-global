@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="sideBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1629"/>
+      <stop offset="100%" stop-color="#0A0D1A"/>
+    </linearGradient>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="physBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="chemBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bioBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" fill="#0D1123"/>
+  <line x1="0" y1="120" x2="800" y2="120" stroke="#1e2a45" stroke-width="1"/>
+  <line x1="0" y1="240" x2="800" y2="240" stroke="#1e2a45" stroke-width="1"/>
+  <line x1="0" y1="360" x2="800" y2="360" stroke="#1e2a45" stroke-width="1"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="172" height="480" fill="url(#sideBg)"/>
+  <rect x="0" y="0" width="172" height="48" fill="#0f1629"/>
+  <text x="18" y="30" font-family="monospace" font-size="13" font-weight="bold" fill="#8B5CF6">Acadedge</text>
+  <text x="18" y="42" font-family="sans-serif" font-size="7" fill="#4b5563" letter-spacing="2">DREAM · PERSEVERE · ACHIEVE</text>
+
+  <!-- Student info -->
+  <circle cx="30" cy="76" r="16" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="30" y="81" font-family="sans-serif" font-size="11" font-weight="bold" fill="#a78bfa" text-anchor="middle">PB</text>
+  <rect x="54" y="67" width="70" height="8" rx="3" fill="#e2e8f0" fill-opacity="0.65"/>
+  <rect x="54" y="80" width="52" height="6" rx="3" fill="#8B5CF6" fill-opacity="0.5"/>
+
+  <!-- Nav items -->
+  <rect x="10" y="106" width="152" height="28" rx="6" fill="#8B5CF6" fill-opacity="0.15"/>
+  <rect x="20" y="114" width="10" height="10" rx="2" fill="#8B5CF6"/>
+  <rect x="36" y="116" width="58" height="7" rx="3" fill="#e2e8f0" fill-opacity="0.75"/>
+
+  <rect x="20" y="150" width="10" height="10" rx="2" fill="#4b5563"/>
+  <rect x="36" y="152" width="70" height="7" rx="3" fill="#4b5563" fill-opacity="0.55"/>
+
+  <rect x="20" y="178" width="10" height="10" rx="2" fill="#4b5563"/>
+  <rect x="36" y="180" width="50" height="7" rx="3" fill="#4b5563" fill-opacity="0.55"/>
+
+  <rect x="20" y="206" width="10" height="10" rx="2" fill="#4b5563"/>
+  <rect x="36" y="208" width="62" height="7" rx="3" fill="#4b5563" fill-opacity="0.55"/>
+
+  <rect x="20" y="234" width="10" height="10" rx="2" fill="#4b5563"/>
+  <rect x="36" y="236" width="44" height="7" rx="3" fill="#4b5563" fill-opacity="0.55"/>
+
+  <rect x="20" y="262" width="10" height="10" rx="2" fill="#4b5563"/>
+  <rect x="36" y="264" width="56" height="7" rx="3" fill="#4b5563" fill-opacity="0.55"/>
+
+  <!-- LIVE badge -->
+  <rect x="10" y="296" width="152" height="36" rx="8" fill="#ef4444" fill-opacity="0.1" stroke="#ef4444" stroke-opacity="0.3" stroke-width="1"/>
+  <circle cx="24" cy="314" r="5" fill="#ef4444"/>
+  <text x="34" y="318" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ef4444">LIVE NOW</text>
+  <rect x="34" y="322" width="90" height="5" rx="2" fill="#4b5563" fill-opacity="0.5"/>
+
+  <!-- Exam badges -->
+  <text x="18" y="358" font-family="sans-serif" font-size="8" fill="#374151" letter-spacing="1">EXAMS</text>
+  <rect x="10" y="364" width="46" height="18" rx="8" fill="#8B5CF6" fill-opacity="0.15" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="22" y="377" font-family="sans-serif" font-size="8" fill="#a78bfa">JEE</text>
+  <rect x="62" y="364" width="52" height="18" rx="8" fill="#EC4899" fill-opacity="0.12" stroke="#EC4899" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="72" y="377" font-family="sans-serif" font-size="8" fill="#f472b6">NEET</text>
+  <rect x="120" y="364" width="44" height="18" rx="8" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="129" y="377" font-family="sans-serif" font-size="8" fill="#4ade80">OUAT</text>
+
+  <!-- Header -->
+  <rect x="172" y="0" width="628" height="48" fill="#0f1629"/>
+  <text x="192" y="20" font-family="sans-serif" font-size="9" fill="#64748b">Student Dashboard</text>
+  <rect x="558" y="10" width="110" height="28" rx="6" fill="#8B5CF6" fill-opacity="0.15" stroke="#8B5CF6" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="578" y="29" font-family="sans-serif" font-size="9" fill="#a78bfa">Explore Courses</text>
+  <rect x="678" y="10" width="100" height="28" rx="6" fill="#EC4899" fill-opacity="0.15" stroke="#EC4899" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="700" y="29" font-family="sans-serif" font-size="9" fill="#f472b6">Call Now</text>
+
+  <!-- Stat cards -->
+  <rect x="188" y="60" width="126" height="64" rx="8" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="202" y="80" font-family="sans-serif" font-size="9" fill="#64748b">Students Enrolled</text>
+  <text x="202" y="104" font-family="sans-serif" font-size="20" font-weight="bold" fill="#a78bfa">10K+</text>
+
+  <rect x="326" y="60" width="126" height="64" rx="8" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="340" y="80" font-family="sans-serif" font-size="9" fill="#64748b">Success Rate</text>
+  <text x="340" y="104" font-family="sans-serif" font-size="20" font-weight="bold" fill="#22c55e">95%</text>
+
+  <rect x="464" y="60" width="126" height="64" rx="8" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="478" y="80" font-family="sans-serif" font-size="9" fill="#64748b">Video Lectures</text>
+  <text x="478" y="104" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f472b6">500+</text>
+
+  <rect x="602" y="60" width="166" height="64" rx="8" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="616" y="80" font-family="sans-serif" font-size="9" fill="#64748b">Next Scholarship Test</text>
+  <text x="616" y="104" font-family="sans-serif" font-size="14" font-weight="bold" fill="#f59e0b">This Sunday</text>
+
+  <!-- Live class banner -->
+  <rect x="188" y="136" width="408" height="64" rx="10" fill="url(#bannerGrad)" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1"/>
+  <circle cx="208" cy="168" r="8" fill="#ef4444"/>
+  <text x="208" y="172" font-family="sans-serif" font-size="7" font-weight="bold" fill="white" text-anchor="middle">LIVE</text>
+  <text x="226" y="158" font-family="sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">NEET 2026 — Biology: Human Physiology</text>
+  <text x="226" y="174" font-family="sans-serif" font-size="9" fill="#a78bfa">Dr. R. Sharma  ·  Today 5:00 PM  ·  1,240 students joined</text>
+  <rect x="524" y="152" width="64" height="24" rx="6" fill="#8B5CF6"/>
+  <text x="537" y="168" font-family="sans-serif" font-size="9" font-weight="bold" fill="white">Join Now</text>
+
+  <!-- Subject progress -->
+  <rect x="188" y="212" width="408" height="148" rx="10" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="206" y="234" font-family="sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">Subject Progress — NEET 2026</text>
+  <!-- Physics -->
+  <text x="206" y="258" font-family="sans-serif" font-size="9" fill="#94a3b8">Physics</text>
+  <rect x="266" y="249" width="290" height="10" rx="5" fill="#1e2a45"/>
+  <rect x="266" y="249" width="203" height="10" rx="5" fill="url(#physBar)"/>
+  <text x="563" y="259" font-family="monospace" font-size="8" fill="#a78bfa">70%</text>
+  <!-- Chemistry -->
+  <text x="206" y="286" font-family="sans-serif" font-size="9" fill="#94a3b8">Chemistry</text>
+  <rect x="266" y="277" width="290" height="10" rx="5" fill="#1e2a45"/>
+  <rect x="266" y="277" width="232" height="10" rx="5" fill="url(#chemBar)"/>
+  <text x="563" y="287" font-family="monospace" font-size="8" fill="#f472b6">80%</text>
+  <!-- Biology -->
+  <text x="206" y="314" font-family="sans-serif" font-size="9" fill="#94a3b8">Biology</text>
+  <rect x="266" y="305" width="290" height="10" rx="5" fill="#1e2a45"/>
+  <rect x="266" y="305" width="261" height="10" rx="5" fill="url(#bioBar)"/>
+  <text x="563" y="315" font-family="monospace" font-size="8" fill="#4ade80">90%</text>
+  <!-- Mock score trend -->
+  <text x="206" y="344" font-family="sans-serif" font-size="9" fill="#64748b">Mock Test Scores →</text>
+  <polyline points="266,348 300,344 334,340 368,336 402,330 436,324 470,318 504,310 538,305" stroke="#8B5CF6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="538" cy="305" r="4" fill="#a78bfa"/>
+  <text x="544" y="309" font-family="sans-serif" font-size="8" font-weight="bold" fill="#a78bfa">+23 pts</text>
+
+  <!-- Topper card -->
+  <rect x="608" y="136" width="160" height="108" rx="10" fill="#131929" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="608" y="136" width="160" height="36" rx="10" fill="#8B5CF6" fill-opacity="0.12"/>
+  <rect x="608" y="156" width="160" height="16" fill="#131929"/>
+  <text x="624" y="160" font-family="sans-serif" font-size="9" font-weight="bold" fill="#a78bfa">TOPPER</text>
+  <rect x="670" y="140" width="46" height="16" rx="6" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="676" y="152" font-family="sans-serif" font-size="8" fill="#f59e0b">NEET 24</text>
+  <circle cx="638" cy="192" r="18" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="638" y="197" font-family="sans-serif" font-size="11" font-weight="bold" fill="#a78bfa" text-anchor="middle">PB</text>
+  <text x="666" y="184" font-family="sans-serif" font-size="9" font-weight="bold" fill="#e2e8f0">Pratyasha B.</text>
+  <text x="666" y="197" font-family="sans-serif" font-size="8" fill="#22c55e">691 / 720</text>
+  <text x="666" y="209" font-family="sans-serif" font-size="8" fill="#64748b">NEET 2024</text>
+  <text x="624" y="232" font-family="sans-serif" font-size="8" fill="#64748b">01 / 05  ·  view all toppers</text>
+
+  <!-- Scholarship test card -->
+  <rect x="608" y="256" width="160" height="104" rx="10" fill="#131929" stroke="#f59e0b" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="624" y="278" font-family="sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">Scholarship Test</text>
+  <rect x="624" y="284" width="128" height="1" fill="#1e2a45"/>
+  <text x="624" y="300" font-family="sans-serif" font-size="8" fill="#94a3b8">NEET 2026 · Every Sunday</text>
+  <text x="624" y="318" font-family="sans-serif" font-size="8" fill="#64748b">Earn up to</text>
+  <text x="668" y="318" font-family="sans-serif" font-size="10" font-weight="bold" fill="#f59e0b">100% Fee Waiver</text>
+  <rect x="624" y="328" width="130" height="24" rx="6" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="658" y="344" font-family="sans-serif" font-size="9" font-weight="bold" fill="#f59e0b">Register Free</text>
+
+  <!-- Video thumbnails strip -->
+  <rect x="188" y="372" width="580" height="78" rx="10" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="204" y="392" font-family="sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">Continue Watching</text>
+  <!-- Thumb 1 -->
+  <rect x="204" y="400" width="100" height="42" rx="6" fill="#8B5CF6" fill-opacity="0.18" stroke="#8B5CF6" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="254" cy="421" r="8" fill="#8B5CF6" fill-opacity="0.5"/>
+  <polygon points="251,417 251,425 259,421" fill="white"/>
+  <rect x="204" y="436" width="70" height="5" rx="2" fill="#8B5CF6" fill-opacity="0.4"/>
+  <!-- Thumb 2 -->
+  <rect x="318" y="400" width="100" height="42" rx="6" fill="#EC4899" fill-opacity="0.12" stroke="#EC4899" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="368" cy="421" r="8" fill="#EC4899" fill-opacity="0.4"/>
+  <polygon points="365,417 365,425 373,421" fill="white"/>
+  <rect x="318" y="436" width="80" height="5" rx="2" fill="#EC4899" fill-opacity="0.35"/>
+  <!-- Thumb 3 -->
+  <rect x="432" y="400" width="100" height="42" rx="6" fill="#22c55e" fill-opacity="0.1" stroke="#22c55e" stroke-opacity="0.2" stroke-width="1"/>
+  <circle cx="482" cy="421" r="8" fill="#22c55e" fill-opacity="0.4"/>
+  <polygon points="479,417 479,425 487,421" fill="white"/>
+  <rect x="432" y="436" width="65" height="5" rx="2" fill="#22c55e" fill-opacity="0.35"/>
+  <!-- Thumb 4 -->
+  <rect x="546" y="400" width="100" height="42" rx="6" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-opacity="0.2" stroke-width="1"/>
+  <circle cx="596" cy="421" r="8" fill="#f59e0b" fill-opacity="0.4"/>
+  <polygon points="593,417 593,425 601,421" fill="white"/>
+  <rect x="546" y="436" width="75" height="5" rx="2" fill="#f59e0b" fill-opacity="0.35"/>
+  <!-- more indicator -->
+  <rect x="660" y="400" width="100" height="42" rx="6" fill="#131929" stroke="#1e2a45" stroke-width="1"/>
+  <text x="710" y="418" font-family="sans-serif" font-size="10" fill="#475569" text-anchor="middle">500+</text>
+  <text x="710" y="432" font-family="sans-serif" font-size="8" fill="#374151" text-anchor="middle">more videos</text>
+</svg>

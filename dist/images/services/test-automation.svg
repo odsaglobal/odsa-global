@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="white" stroke-width="0.4" opacity="0.05"/>
+    </pattern>
+    <radialGradient id="gl" cx="40%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#070B14"/>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <rect width="800" height="450" fill="url(#gl)"/>
+  <circle cx="700" cy="80" r="110" fill="#EC4899" opacity="0.03"/>
+  <circle cx="100" cy="390" r="80" fill="#f43f5e" opacity="0.04"/>
+
+  <!-- Terminal window -->
+  <rect x="70" y="35" width="660" height="385" rx="12" fill="#0d1420" stroke="rgba(236,72,153,0.12)" stroke-width="1"/>
+  <!-- Title bar -->
+  <rect x="70" y="35" width="660" height="36" rx="12" fill="#141d2e"/>
+  <rect x="70" y="57" width="660" height="14" fill="#141d2e"/>
+  <!-- Traffic lights -->
+  <circle cx="98" cy="53" r="5.5" fill="#FF5F57"/>
+  <circle cx="116" cy="53" r="5.5" fill="#FFBD2E"/>
+  <circle cx="134" cy="53" r="5.5" fill="#28CA41"/>
+  <!-- Tab -->
+  <rect x="158" y="42" width="130" height="24" rx="4" fill="#0c1322"/>
+  <text x="172" y="58" font-family="monospace" font-size="11" fill="#EC4899">test-runner.log</text>
+
+  <!-- Suite header -->
+  <text x="92" y="100" font-family="monospace" font-size="12" fill="#6b7280">  PASS  </text>
+  <text x="154" y="100" font-family="monospace" font-size="12" fill="#9ca3af">src/components/__tests__/</text>
+  <text x="92" y="120" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="120" font-family="monospace" font-size="12" fill="#9ca3af">renders without crashing</text>
+  <text x="600" y="120" font-family="monospace" font-size="11" fill="#4ade80">12ms</text>
+  <text x="92" y="140" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="140" font-family="monospace" font-size="12" fill="#9ca3af">displays correct title</text>
+  <text x="600" y="140" font-family="monospace" font-size="11" fill="#4ade80">8ms</text>
+  <text x="92" y="160" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="160" font-family="monospace" font-size="12" fill="#9ca3af">handles click events</text>
+  <text x="600" y="160" font-family="monospace" font-size="11" fill="#4ade80">24ms</text>
+  <text x="92" y="180" font-family="monospace" font-size="12" fill="#f87171">  ✕</text>
+  <text x="110" y="180" font-family="monospace" font-size="12" fill="#f87171">async data fetch (timeout)</text>
+  <text x="600" y="180" font-family="monospace" font-size="11" fill="#f87171">5023ms</text>
+  <text x="92" y="200" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="200" font-family="monospace" font-size="12" fill="#9ca3af">form validation works</text>
+  <text x="600" y="200" font-family="monospace" font-size="11" fill="#4ade80">18ms</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="212" x2="712" y2="212" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+  <text x="92" y="232" font-family="monospace" font-size="12" fill="#6b7280">  PASS  </text>
+  <text x="154" y="232" font-family="monospace" font-size="12" fill="#9ca3af">src/api/__tests__/</text>
+  <text x="92" y="252" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="252" font-family="monospace" font-size="12" fill="#9ca3af">GET /users returns 200</text>
+  <text x="600" y="252" font-family="monospace" font-size="11" fill="#4ade80">31ms</text>
+  <text x="92" y="272" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="272" font-family="monospace" font-size="12" fill="#9ca3af">POST /auth validates token</text>
+  <text x="600" y="272" font-family="monospace" font-size="11" fill="#4ade80">14ms</text>
+  <text x="92" y="292" font-family="monospace" font-size="12" fill="#4ade80">  ✓</text>
+  <text x="110" y="292" font-family="monospace" font-size="12" fill="#9ca3af">handles 404 gracefully</text>
+  <text x="600" y="292" font-family="monospace" font-size="11" fill="#4ade80">9ms</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="305" x2="712" y2="305" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+  <!-- Summary row -->
+  <text x="92" y="330" font-family="monospace" font-size="13" fill="#6b7280">Test Suites:</text>
+  <text x="210" y="330" font-family="monospace" font-size="13" fill="#f87171">1 failed</text>
+  <text x="285" y="330" font-family="monospace" font-size="13" fill="#6b7280">,</text>
+  <text x="296" y="330" font-family="monospace" font-size="13" fill="#4ade80">2 passed</text>
+  <text x="92" y="352" font-family="monospace" font-size="13" fill="#6b7280">Tests:</text>
+  <text x="160" y="352" font-family="monospace" font-size="13" fill="#f87171">1 failed</text>
+  <text x="235" y="352" font-family="monospace" font-size="13" fill="#6b7280">,</text>
+  <text x="246" y="352" font-family="monospace" font-size="13" fill="#4ade80">7 passed</text>
+  <text x="330" y="352" font-family="monospace" font-size="13" fill="#6b7280">,</text>
+  <text x="342" y="352" font-family="monospace" font-size="13" fill="#9ca3af">8 total</text>
+
+  <!-- Coverage bar -->
+  <text x="92" y="378" font-family="monospace" font-size="12" fill="#6b7280">Coverage:</text>
+  <rect x="200" y="367" width="400" height="14" rx="4" fill="#0a1018"/>
+  <rect x="200" y="367" width="344" height="14" rx="4" fill="rgba(236,72,153,0.6)"/>
+  <text x="614" y="379" font-family="monospace" font-size="12" fill="#EC4899">86%</text>
+
+  <!-- Cursor -->
+  <text x="92" y="405" font-family="monospace" font-size="13" fill="#9ca3af">$</text>
+  <rect x="103" y="393" width="8" height="14" rx="1" fill="#EC4899" opacity="0.85"/>
+</svg>

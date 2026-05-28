@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="white" stroke-width="0.4" opacity="0.05"/>
+    </pattern>
+    <radialGradient id="gl" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur4" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="#070B14"/>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <rect width="800" height="450" fill="url(#gl)"/>
+
+  <!-- Connection lines first (behind nodes) -->
+  <!-- Center to AWS -->
+  <line x1="400" y1="225" x2="195" y2="130" stroke="#0EA5E9" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.4"/>
+  <!-- Center to Azure -->
+  <line x1="400" y1="225" x2="605" y2="130" stroke="#0EA5E9" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.4"/>
+  <!-- Center to GCP -->
+  <line x1="400" y1="225" x2="190" y2="330" stroke="#0EA5E9" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.4"/>
+  <!-- Center to K8s -->
+  <line x1="400" y1="225" x2="610" y2="330" stroke="#0EA5E9" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.4"/>
+  <!-- Center to monitoring -->
+  <line x1="400" y1="225" x2="400" y2="380" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.3"/>
+
+  <!-- Animated pulse dots on lines -->
+  <circle cx="298" cy="177" r="4" fill="#0EA5E9" opacity="0.7"/>
+  <circle cx="503" cy="177" r="4" fill="#0EA5E9" opacity="0.7"/>
+  <circle cx="295" cy="278" r="4" fill="#0EA5E9" opacity="0.5"/>
+  <circle cx="505" cy="278" r="4" fill="#0EA5E9" opacity="0.5"/>
+
+  <!-- Glow behind center -->
+  <circle cx="400" cy="225" r="70" fill="#0EA5E9" opacity="0.06" filter="url(#blur4)"/>
+
+  <!-- Central cloud hub -->
+  <rect x="338" y="183" width="124" height="84" rx="14" fill="#0d1f38" stroke="#0EA5E9" stroke-width="1.5" opacity="0.95"/>
+  <!-- Cloud icon inside -->
+  <path d="M 380 235 Q 366 235 366 221 Q 366 210 377 209 Q 378 199 390 199 Q 400 199 403 208 Q 412 208 414 216 Q 420 216 420 224 Q 420 235 407 235 Z" fill="#0EA5E9" opacity="0.85"/>
+  <text x="400" y="256" font-family="sans-serif" font-size="10" fill="#7dd3fc" text-anchor="middle" font-weight="bold">HUB</text>
+
+  <!-- AWS node -->
+  <rect x="138" y="90" width="114" height="80" rx="12" fill="#0d1420" stroke="rgba(255,153,0,0.4)" stroke-width="1.5"/>
+  <circle cx="195" cy="115" r="16" fill="rgba(255,153,0,0.12)"/>
+  <text x="195" y="119" font-family="monospace" font-size="10" fill="#FF9900" text-anchor="middle" font-weight="bold">AWS</text>
+  <rect x="154" y="138" width="82" height="7" rx="2" fill="#1a2436"/>
+  <rect x="162" y="150" width="66" height="7" rx="2" fill="#141d2e"/>
+  <!-- online dot -->
+  <circle cx="240" cy="96" r="4" fill="#22c55e"/>
+
+  <!-- Azure node -->
+  <rect x="548" y="90" width="114" height="80" rx="12" fill="#0d1420" stroke="rgba(0,114,198,0.4)" stroke-width="1.5"/>
+  <circle cx="605" cy="115" r="16" fill="rgba(0,114,198,0.12)"/>
+  <text x="605" y="119" font-family="monospace" font-size="10" fill="#0078D4" text-anchor="middle" font-weight="bold">Azure</text>
+  <rect x="564" y="138" width="82" height="7" rx="2" fill="#1a2436"/>
+  <rect x="572" y="150" width="66" height="7" rx="2" fill="#141d2e"/>
+  <circle cx="650" cy="96" r="4" fill="#22c55e"/>
+
+  <!-- GCP node -->
+  <rect x="133" y="295" width="114" height="80" rx="12" fill="#0d1420" stroke="rgba(66,133,244,0.4)" stroke-width="1.5"/>
+  <circle cx="190" cy="320" r="16" fill="rgba(66,133,244,0.12)"/>
+  <text x="190" y="324" font-family="monospace" font-size="10" fill="#4285F4" text-anchor="middle" font-weight="bold">GCP</text>
+  <rect x="149" y="343" width="82" height="7" rx="2" fill="#1a2436"/>
+  <rect x="157" y="355" width="66" height="7" rx="2" fill="#141d2e"/>
+  <circle cx="235" cy="301" r="4" fill="#22c55e"/>
+
+  <!-- Kubernetes node -->
+  <rect x="553" y="295" width="114" height="80" rx="12" fill="#0d1420" stroke="rgba(50,108,229,0.4)" stroke-width="1.5"/>
+  <circle cx="610" cy="320" r="16" fill="rgba(50,108,229,0.12)"/>
+  <text x="610" y="324" font-family="monospace" font-size="10" fill="#326CE5" text-anchor="middle" font-weight="bold">K8s</text>
+  <rect x="569" y="343" width="82" height="7" rx="2" fill="#1a2436"/>
+  <rect x="577" y="355" width="66" height="7" rx="2" fill="#141d2e"/>
+  <circle cx="655" cy="301" r="4" fill="#22c55e"/>
+
+  <!-- Monitoring node at bottom -->
+  <rect x="340" y="388" width="120" height="46" rx="10" fill="#0d1420" stroke="rgba(99,102,241,0.4)" stroke-width="1.5"/>
+  <text x="400" y="414" font-family="sans-serif" font-size="11" fill="#6366F1" text-anchor="middle" font-weight="bold">Monitoring</text>
+  <circle cx="450" cy="395" r="4" fill="#22c55e"/>
+
+  <!-- Status legend -->
+  <circle cx="80" cy="24" r="4" fill="#22c55e"/>
+  <text x="90" y="28" font-family="sans-serif" font-size="10" fill="#6b7280">All services healthy</text>
+  <text x="660" y="28" font-family="monospace" font-size="10" fill="#374151">3 regions active</text>
+</svg>
