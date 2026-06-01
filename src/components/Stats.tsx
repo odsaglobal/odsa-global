@@ -71,13 +71,7 @@ function AnimatedCounter({ value, suffix, color }: { value: number; suffix: stri
 
 export default function Stats() {
   return (
-    <section id="stats" className="relative py-24 overflow-hidden" style={{ background: 'linear-gradient(180deg, #0A0D1A 0%, #0D1123 50%, #0A0D1A 100%)' }}>
-      {/* Horizontal gradient lines */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-cyan/30 to-transparent" />
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-purple/30 to-transparent" />
-
-      <div className="orb w-[800px] h-[400px] bg-brand-indigo/10 top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 pointer-events-none" />
-
+    <section id="stats" className="relative py-24 bg-gray-50 overflow-hidden border-y border-black/[0.06]">
       <div className="w-full px-6 lg:px-12 xl:px-20">
         {/* Header */}
         <motion.div
@@ -87,8 +81,8 @@ export default function Stats() {
           transition={{ duration: 0.7 }}
           className="text-center mb-16"
         >
-          <span className="section-tag mb-4">By the Numbers</span>
-          <h2 className="text-4xl sm:text-5xl font-black text-white mt-4">
+          <span className="section-tag mb-4 inline-block">By the Numbers</span>
+          <h2 className="text-4xl sm:text-5xl font-black text-gray-900 mt-4 mb-4">
             Proven at{' '}
             <span className="gradient-text-alt">Scale</span>
           </h2>
@@ -103,12 +97,12 @@ export default function Stats() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.6, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
-              className="group glass-card rounded-2xl p-6 text-center hover:bg-white/[0.06] transition-colors duration-300"
+              className="group bg-white border border-black/[0.07] shadow-sm rounded-2xl p-6 text-center hover:shadow-md transition-all duration-300"
             >
               <div className="mb-3">
                 <AnimatedCounter value={stat.value} suffix={stat.suffix} color={stat.color} />
               </div>
-              <div className="text-base font-bold text-white mb-1">{stat.label}</div>
+              <div className="text-base font-bold text-gray-900 mb-1">{stat.label}</div>
               <div className="text-xs text-slate-500">{stat.description}</div>
             </motion.div>
           ))}

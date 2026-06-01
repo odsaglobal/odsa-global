@@ -10,6 +10,7 @@ const products = [
     slug: 'assertone',
     description: 'ETL test automation & data validation platform',
     icon: FlaskConical,
+    logo: '/images/products/assertone-logo.png',
     color: 'from-brand-cyan to-blue-600',
     badge: 'Data Quality',
   },
@@ -18,6 +19,7 @@ const products = [
     slug: 'acadedge',
     description: 'JEE, NEET & OUAT entrance exam prep platform',
     icon: GraduationCap,
+    logo: '/images/products/acadedge-logo.webp',
     color: 'from-brand-purple to-brand-pink',
     badge: 'Exam Prep',
   },
@@ -26,9 +28,7 @@ const products = [
 const navLinks = [
   { name: 'Services', href: '#services' },
   { name: 'Solutions', href: '#features' },
-  { name: 'Stats', href: '#stats' },
-  { name: 'Testimonials', href: '#testimonials' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Testimonials', href: '#testimonials' },  { name: 'About', href: '/about' },  { name: 'Careers', href: '/careers' },  { name: 'Contact', href: '/contact' },
 ]
 
 export default function Navbar() {
@@ -79,13 +79,10 @@ export default function Navbar() {
 
   return (
     <motion.nav
-      initial={{ y: -100, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? 'bg-navy-900/95 backdrop-blur-xl shadow-2xl shadow-black/40 border-b border-white/5'
-          : 'bg-navy-900/70 backdrop-blur-md border-b border-white/5'
+          ? 'bg-black backdrop-blur-xl shadow-2xl shadow-black/40 border-b border-white/5'
+          : 'bg-black backdrop-blur-md border-b border-white/5'
       }`}
     >
       <div className="w-full px-6 lg:px-12 xl:px-20">
@@ -97,7 +94,7 @@ export default function Navbar() {
               <img
                 src="/logo.png"
                 alt="ODSA Global"
-                className="h-[5.5rem] sm:h-16 lg:h-28 w-auto transition-transform duration-300 group-hover:scale-105"
+                className="h-20 w-auto transition-transform duration-300 group-hover:scale-105"
                 onError={(e) => { e.currentTarget.style.display = 'none' }}
               />
             </div>
@@ -109,7 +106,7 @@ export default function Navbar() {
             <div ref={productsRef} className="relative">
               <button
                 onClick={() => setIsProductsOpen(!isProductsOpen)}
-                className="relative flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200 rounded-lg hover:bg-white/5 group"
+                className="relative flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-white hover:text-brand-cyan transition-colors duration-200 rounded-lg hover:bg-white/5 group"
               >
                 Products
                 <ChevronDown size={13} className={`transition-transform duration-200 ${isProductsOpen ? 'rotate-180' : ''}`} />
@@ -134,9 +131,6 @@ export default function Navbar() {
                           onClick={() => setIsProductsOpen(false)}
                           className="w-full flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-white/5 transition-colors group/item"
                         >
-                          <div className={`w-9 h-9 rounded-xl bg-gradient-to-br ${product.color} flex items-center justify-center flex-shrink-0 shadow-lg`}>
-                            <product.icon size={16} className="text-white" />
-                          </div>
                           <div className="text-left">
                             <div className="flex items-center gap-2">
                               <span className="text-sm font-semibold text-white group-hover/item:gradient-text">{product.name}</span>
@@ -156,7 +150,7 @@ export default function Navbar() {
               <button
                 key={link.name}
                 onClick={() => handleNavClick(link.href)}
-                className="relative px-4 py-2 text-sm font-medium text-slate-400 hover:text-white transition-colors duration-200 rounded-lg hover:bg-white/5 group"
+                className="relative px-4 py-2 text-sm font-medium text-white hover:text-brand-cyan transition-colors duration-200 rounded-lg hover:bg-white/5 group"
               >
                 {link.name}
                 <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-px bg-gradient-to-r from-brand-cyan to-brand-purple transition-all duration-300 group-hover:w-3/4" />
@@ -212,7 +206,7 @@ export default function Navbar() {
 
           {/* Mobile menu button */}
           <button
-            className="lg:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-colors"
+            className="lg:hidden p-2 rounded-lg text-white hover:text-brand-cyan hover:bg-white/5 transition-colors"
             onClick={() => setIsMobileOpen(!isMobileOpen)}
             aria-label="Toggle menu"
           >
@@ -256,9 +250,6 @@ export default function Navbar() {
                           onClick={() => setIsMobileOpen(false)}
                           className="w-full flex items-center gap-3 px-4 py-3 hover:bg-white/5 transition-colors"
                         >
-                          <div className={`w-8 h-8 rounded-lg bg-gradient-to-br ${product.color} flex items-center justify-center flex-shrink-0`}>
-                            <product.icon size={14} className="text-white" />
-                          </div>
                           <div className="text-left">
                             <div className="text-sm font-semibold text-white">{product.name}</div>
                             <div className="text-xs text-slate-500">{product.badge}</div>

@@ -39,6 +39,7 @@ export default {
         'pulse-glow': 'pulse-glow 3s ease-in-out infinite',
         'spin-slow': 'spin 20s linear infinite',
         'gradient-shift': 'gradient-shift 4s ease infinite',
+        'marquee': 'marquee 30s linear infinite',
       },
       keyframes: {
         float: {
@@ -52,6 +53,10 @@ export default {
         'gradient-shift': {
           '0%, 100%': { backgroundPosition: '0% 50%' },
           '50%': { backgroundPosition: '100% 50%' },
+        },
+        'marquee': {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
         },
       },
       boxShadow: {

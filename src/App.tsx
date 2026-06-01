@@ -6,6 +6,13 @@ import Signup from './pages/Signup'
 import Dashboard from './pages/Dashboard'
 import ServiceDetailPage from './pages/ServiceDetailPage'
 import ProductDetailPage from './pages/ProductDetailPage'
+import CareersPage from './pages/CareersPage'
+import JobDetailPage from './pages/JobDetailPage'
+import AboutPage from './pages/AboutPage'
+import ContactPage from './pages/ContactPage'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import TermsOfService from './pages/TermsOfService'
+import CookiePolicy from './pages/CookiePolicy'
 import { ReactNode, useEffect } from 'react'
 
 function ScrollToTop() {
@@ -48,6 +55,13 @@ function AppRoutes() {
       <Route path="/" element={<Home />} />
       <Route path="/services/:slug" element={<ServiceDetailPage />} />
       <Route path="/products/:slug" element={<ProductDetailPage />} />
+      <Route path="/careers" element={<CareersPage />} />
+      <Route path="/careers/:jobId" element={<JobDetailPage />} />
+      <Route path="/about" element={<AboutPage />} />
+      <Route path="/contact" element={<ContactPage />} />
+      <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+      <Route path="/terms-of-service" element={<TermsOfService />} />
+      <Route path="/cookie-policy" element={<CookiePolicy />} />
       <Route
         path="/login"
         element={

@@ -59,9 +59,7 @@ export default function Testimonials() {
   const getIndex = (offset: number) => (current + offset + testimonials.length) % testimonials.length
 
   return (
-    <section id="testimonials" className="relative py-28 bg-navy-800 overflow-hidden">
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-lime/30 to-transparent" />
-      <div className="orb w-[600px] h-[400px] bg-brand-pink/8 bottom-0 left-1/2 -translate-x-1/2 pointer-events-none" />
+    <section id="testimonials" className="relative py-28 bg-white overflow-hidden">
 
       <div className="w-full px-6 lg:px-12 xl:px-20">
         {/* Header */}
@@ -72,12 +70,12 @@ export default function Testimonials() {
           transition={{ duration: 0.7 }}
           className="text-center mb-16"
         >
-          <span className="section-tag mb-4">Testimonials</span>
-          <h2 className="text-4xl sm:text-5xl font-black text-white mt-4 mb-4">
+          <span className="section-tag mb-4 inline-block">Testimonials</span>
+          <h2 className="text-4xl sm:text-5xl font-black text-gray-900 mt-4 mb-4">
             Trusted by{' '}
             <span className="gradient-text">Industry Leaders</span>
           </h2>
-          <p className="text-slate-400 max-w-xl mx-auto">
+          <p className="text-base text-slate-600 max-w-xl mx-auto">
             Don't take our word for it — hear from the teams who've shipped better software with us.
           </p>
         </motion.div>
@@ -91,10 +89,10 @@ export default function Testimonials() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -30 }}
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-              className="glass-card rounded-3xl p-8 sm:p-12 relative"
+              className="bg-white border border-black/[0.06] shadow-xl rounded-3xl p-8 sm:p-12 relative"
             >
               {/* Quote icon */}
-              <div className="absolute top-8 right-8 text-white/5">
+              <div className="absolute top-8 right-8 text-black/5">
                 <Quote size={80} />
               </div>
 
@@ -107,7 +105,7 @@ export default function Testimonials() {
                 </div>
 
                 {/* Text */}
-                <p className="text-lg sm:text-xl text-slate-200 leading-relaxed mb-8 font-light">
+                <p className="text-lg sm:text-xl text-slate-700 leading-relaxed mb-8 font-light">
                   "{testimonials[current].text}"
                 </p>
 
@@ -119,8 +117,8 @@ export default function Testimonials() {
                     {testimonials[current].avatar}
                   </div>
                   <div>
-                    <div className="font-semibold text-white">{testimonials[current].name}</div>
-                    <div className="text-sm text-slate-400">
+                    <div className="font-semibold text-gray-900">{testimonials[current].name}</div>
+                    <div className="text-sm text-slate-500">
                       {testimonials[current].role} · {testimonials[current].company}
                     </div>
                   </div>
@@ -133,8 +131,7 @@ export default function Testimonials() {
           <div className="flex items-center justify-between mt-8">
             <button
               onClick={prev}
-              className="w-11 h-11 rounded-xl glass-card border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-white/20 transition-all duration-200"
-              aria-label="Previous testimonial"
+              className="w-11 h-11 rounded-xl bg-white border border-black/10 flex items-center justify-center text-slate-500 hover:text-gray-900 hover:border-black/20 transition-all duration-200"
             >
               <ChevronLeft size={18} />
             </button>
@@ -148,7 +145,7 @@ export default function Testimonials() {
                   className={`h-1.5 rounded-full transition-all duration-300 ${
                     i === current
                       ? 'w-8 bg-gradient-to-r from-brand-cyan to-brand-purple'
-                      : 'w-1.5 bg-white/20 hover:bg-white/40'
+                      : 'w-1.5 bg-black/20 hover:bg-black/40'
                   }`}
                   aria-label={`Go to testimonial ${i + 1}`}
                 />
@@ -157,34 +154,13 @@ export default function Testimonials() {
 
             <button
               onClick={next}
-              className="w-11 h-11 rounded-xl glass-card border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-white/20 transition-all duration-200"
-              aria-label="Next testimonial"
+              className="w-11 h-11 rounded-xl bg-white border border-black/10 flex items-center justify-center text-slate-500 hover:text-gray-900 hover:border-black/20 transition-all duration-200"
             >
               <ChevronRight size={18} />
             </button>
           </div>
         </div>
 
-        {/* Mini cards below */}
-        <div className="hidden lg:grid grid-cols-5 gap-3 mt-12">
-          {testimonials.map((t, i) => (
-            <button
-              key={t.name}
-              onClick={() => setCurrent(i)}
-              className={`glass-card rounded-xl p-4 text-left transition-all duration-300 ${
-                i === current ? 'border border-brand-purple/40 bg-brand-purple/5' : 'border border-transparent hover:border-white/10'
-              }`}
-            >
-              <div className="flex items-center gap-2 mb-2">
-                <div className={`w-7 h-7 rounded-full bg-gradient-to-br ${t.avatarColor} flex items-center justify-center text-xs font-bold text-white`}>
-                  {t.avatar}
-                </div>
-                <div className="text-xs font-medium text-white truncate">{t.name}</div>
-              </div>
-              <div className="text-xs text-slate-500 truncate">{t.company}</div>
-            </button>
-          ))}
-        </div>
       </div>
     </section>
   )

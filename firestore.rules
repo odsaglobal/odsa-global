@@ -7,6 +7,19 @@ service cloud.firestore {
       allow read, update, delete: if false;
     }
 
+    match /jobs/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /applications/{docId} {
+      allow create: if request.resource.data.keys().hasAll(['name', 'email', 'coverLetter', 'jobId', 'jobTitle'])
+        && request.resource.data.name.size() > 0
+        && request.resource.data.email.size() > 4
+        && request.resource.data.coverLetter.size() >= 20;
+      allow read, update, delete: if false;
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }

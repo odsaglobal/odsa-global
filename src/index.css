@@ -63,6 +63,13 @@
     background-clip: text;
   }
 
+  .gradient-text-hero {
+    background: linear-gradient(90deg, #4F46E5 0%, #8B5CF6 50%, #22C55E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
   .glass {
     background: rgba(255, 255, 255, 0.03);
     backdrop-filter: blur(12px);
@@ -100,24 +107,29 @@
 
   .btn-primary {
     @apply inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white rounded-xl transition-all duration-300;
-    background: linear-gradient(135deg, #6366F1, #06B6D4);
-    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+    background: #000000;
+    box-shadow: none;
   }
 
   .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 0 40px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white rounded-xl border border-white/20 transition-all duration-300 hover:border-white/40 hover:bg-white/5;
+    @apply inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-black rounded-xl border border-black/20 transition-all duration-300 hover:border-black/40 hover:bg-black/5;
   }
 
   .section-tag {
     @apply inline-flex items-center gap-2 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest rounded-full;
-    background: rgba(99, 102, 241, 0.15);
-    border: 1px solid rgba(99, 102, 241, 0.3);
-    color: #A5B4FC;
+    background: #000000;
+    border: 1px solid #000000;
+    color: #ffffff;
+  }
+
+  .section-label {
+    @apply text-base font-bold uppercase tracking-widest;
+    color: #4ADE80;
   }
 
   .noise-overlay {
@@ -160,4 +172,14 @@ textarea:focus {
 .auth-input:focus {
   border-color: rgba(99, 102, 241, 0.5);
   box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marquee-scroll 14s linear infinite;
+  will-change: transform;
 }

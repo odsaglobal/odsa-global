@@ -41,6 +41,7 @@ export interface ProductData {
   textColor: string
   borderColor: string
   glow: string
+  logo: string
   heroImage: string
   stats: ProductStat[]
   features: ProductFeature[]
@@ -64,6 +65,7 @@ export const products: ProductData[] = [
     textColor: 'text-cyan-400',
     borderColor: 'border-cyan-500/30',
     glow: 'rgba(6,182,212,0.12)',
+    logo: '/images/products/assertone-logo.png',
     heroImage: '/images/products/assertone-hero.svg',
     stats: [
       { value: '1B+', label: 'Rows Validated Daily' },
@@ -154,6 +156,7 @@ export const products: ProductData[] = [
     textColor: 'text-purple-400',
     borderColor: 'border-purple-500/30',
     glow: 'rgba(139,92,246,0.12)',
+    logo: '/images/products/acadedge-logo.webp',
     heroImage: '/images/products/acadedge-hero.svg',
     stats: [
       { value: '10K+', label: 'Students Enrolled' },
